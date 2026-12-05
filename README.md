@@ -4,7 +4,7 @@ Free, **100% client-side** Save Editor for **RPG Maker MZ (`.rmmzsave`)**, **RPG
 
 - 🌐 **Launch Free Online Editor:** [https://nirascode.online/](https://nirascode.online/)
 - 🐺 **Open Wolf RPG Mode Directly:** [https://nirascode.online/?engine=wolf](https://nirascode.online/?engine=wolf)
-- 💻 **Portable Windows Desktop App (v1.4):** [Download on itch.io](https://nirascode.itch.io/nirascode-rpg-maker-mzmv-save-editor)
+- 💻 **Portable Windows Desktop App (v1.4):** [Download on itch.io](https://nirascode.itch.io/nirascode-rpg-maker-mzmv-save-editor) · [Download on Patreon](https://www.patreon.com/NirasCode)
 - 💛 **Updates & Creator Support:** [Patreon](https://www.patreon.com/NirasCode)
 
 ---
@@ -54,7 +54,7 @@ Free, **100% client-side** Save Editor for **RPG Maker MZ (`.rmmzsave`)**, **RPG
 
 ## Online Browser Editor vs. Windows Desktop App
 
-| Feature | [Web Editor (`nirascode.online`)](https://nirascode.online/) | [Windows Desktop App (`itch.io`)](https://nirascode.itch.io/nirascode-rpg-maker-mzmv-save-editor) |
+| Feature | [Web Editor (`nirascode.online`)](https://nirascode.online/) | Windows Desktop App ([itch.io](https://nirascode.itch.io/nirascode-rpg-maker-mzmv-save-editor) & [Patreon](https://www.patreon.com/NirasCode)) |
 | --- | :---: | :---: |
 | RPG Maker MZ (`.rmmzsave`) & MV (`.rpgsave`) | ✅ | ✅ |
 | Wolf RPG v2.x–v3.5 & Pro `Mode 0xFF` ChaCha20 | ✅ | ✅ |
