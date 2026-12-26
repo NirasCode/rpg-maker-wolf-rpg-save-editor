@@ -1,11 +1,11 @@
-# NirasCode RPG Maker & Wolf RPG Save Editor (v1.6)
+# NirasCode RPG Maker & Wolf RPG Save Editor (v1.6.1)
 
 Free, **100% client-side** Save Editor for **RPG Maker MZ (`.rmmzsave`)**, **RPG Maker MV (`.rpgsave`)**, **RPG Maker VX Ace (`.rvdata2`), VX (`.rvdata`) & XP (`.rxdata`)**, **Wolf RPG Editor (`.sav`, extensionless `Save/game` & Pro `Mode 0xFF` ChaCha20)**, and uncompressed JSON save files — with **zero server uploads**.
 
 - 🌐 **Launch Free Online Editor:** [https://nirascode.online/](https://nirascode.online/) ([Deutsch](https://nirascode.online/de) · [日本語](https://nirascode.online/jp) · [한국어](https://nirascode.online/kr))
 - 🟣 **Open RPG Maker VX Ace / VX / XP Mode Directly:** [https://nirascode.online/?engine=rgss](https://nirascode.online/?engine=rgss)
 - 🐺 **Open Wolf RPG Mode Directly:** [https://nirascode.online/?engine=wolf](https://nirascode.online/?engine=wolf)
-- 💻 **Portable Windows Desktop App (v1.6):** [Download on itch.io](https://nirascode.itch.io/nirascode-rpg-maker-mzmv-save-editor) · [Download on Patreon](https://www.patreon.com/NirasCode)
+- 💻 **Portable Windows Desktop App (v1.6.1):** [Download on itch.io](https://nirascode.itch.io/nirascode-rpg-maker-mzmv-save-editor) · [Download on Patreon](https://www.patreon.com/NirasCode)
 - 💛 **Updates & Creator Support:** [Patreon](https://www.patreon.com/NirasCode)
 
 ---
@@ -51,7 +51,7 @@ Available in **English**, **[Deutsch](https://nirascode.online/de)**, **[日本�
 ### 🟣 RPG Maker VX Ace, VX & XP (`.rvdata2`, `.rvdata` & `.rxdata`)
 - Pure-JS **lossless Ruby Marshal 4.8** codec supporting **RPG Maker VX Ace (`.rvdata2`)**, **RPG Maker VX (`.rvdata`)**, and **RPG Maker XP (`.rxdata`)** — preserving custom Ruby classes, circular object graphs, `Table`/`Color`/`Tone` structs, and modded script objects byte-for-byte.
 - Full 11-view editing suite: Overview & Party Manager, Characters (Level, EXP, HP/MP/SP, Equipment, Skills, `param_plus`), Inventory, Item Catalog, Variables, Switches, Self Switches, Location, Smart Value Scanner, Compare 2 Saves, and Raw Data JSON Export.
-- Automatically resolves real item, weapon, armor, skill, map, variable, and switch names from loose `Data/*.rvdata2` / `.rvdata` / `.rxdata` files in both Web & Desktop, while the **Desktop App** also extracts labels straight from encrypted **`Game.rgss3a` / `Game.rgss2a` / `Game.rgssad`** archives.
+- Automatically resolves real item, weapon, armor, skill, map, variable, and switch names from loose `Data/*.rvdata2` / `.rvdata` / `.rxdata` files in both Web & Desktop, while the **Desktop App** also extracts labels straight from encrypted **`Game.rgss3a` / `Game.rgss2a` / `Game.rgssad`** archives and external **`Text/` & `Data/Effects/`** localization files (e.g. *LonaRPG*).
 
 ### 🐺 Wolf RPG Editor (`WolfRPG`)
 - Supports **Wolf RPG v2.x through v3.5+** (`Modes 0x00`, `0x02`, `0x03`) as well as encrypted **Pro `Mode 0xFF` (ChaCha20 + LZ4)** across both `.sav` files and extensionless `Save/game` slots (Shift-JIS & UTF-8).
@@ -67,7 +67,7 @@ Available in **English**, **[Deutsch](https://nirascode.online/de)**, **[日本�
 
 ---
 
-## Online Browser Editor vs. Windows Desktop App (v1.6)
+## Online Browser Editor vs. Windows Desktop App (v1.6.1)
 
 | Feature | [Web Editor (`nirascode.online`)](https://nirascode.online/) | Windows Desktop App ([itch.io](https://nirascode.itch.io/nirascode-rpg-maker-mzmv-save-editor) & [Patreon](https://www.patreon.com/NirasCode)) |
 | --- | :---: | :---: |
@@ -76,9 +76,9 @@ Available in **English**, **[Deutsch](https://nirascode.online/de)**, **[日本�
 | Wolf RPG v2.x–v3.5 & Pro `Mode 0xFF` ChaCha20 | ✅ | ✅ |
 | Undo/Redo, Change Review, Compare 2 Saves & Smart Scanner | ✅ | ✅ |
 | Works on Windows, macOS & Linux (no install) | ✅ | Windows portable `.exe` |
-| Protected `.orig.bak` + rolling pre-save `.bak` snapshots | One-click `Original .bak` | ✅ Automatic |
+| Atomic saves, protected `.orig.bak` & rolling pre-save `.bak` snapshots | One-click `Original .bak` | ✅ Automatic |
 | Automatic `BasicData.wolf` archive extraction | Save-Embedded DB fallback | ✅ Automatic |
-| Automatic `Game.rgss3a` / `Game.rgss2a` / `Game.rgssad` label extraction | Loose `Data/` + `#IDs` & Scanner | ✅ Automatic |
+| Automatic `Game.rgss3a`/`.rgss2a`/`.rgssad` & external `Text/` mod localization | Loose `Data/` + `#IDs` & Scanner | ✅ Automatic |
 
 ---
 
